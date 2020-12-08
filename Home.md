@@ -49,4 +49,4 @@ Within the tools, we define the variables using the names that correspond to our
 ![tools](https://raw.githubusercontent.com/DigiBP/Team-Habsburg-Castle/master/src/common/images/pharmacyBot_11.PNG "Tools")
 
 The response of the webhook is then sent accordingly:
-![response](https://raw.githubusercontent.com/DigiBP/Team-Habsburg-Castle/master/src/common/images/pharmacyBot_11.PNG "Response")
+![response](https://raw.githubusercontent.com/DigiBP/Team-Habsburg-Castle/master/src/common/images/pharmacyBot_12.PNG "Response")
