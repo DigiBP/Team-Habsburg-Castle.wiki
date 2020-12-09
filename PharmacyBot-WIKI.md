@@ -6,9 +6,6 @@ We have defined four simple intents and six entities that we need to collect. Th
 
 ![entities](https://raw.githubusercontent.com/DigiBP/Team-Habsburg-Castle/master/src/common/images/pharmacyBot_1.PNG "Entities")
 
-
-![overview](https://raw.githubusercontent.com/DigiBP/Team-Habsburg-Castle/master/src/common/project_coordination/overview.PNG "Project Overview")
-
 The created scenario uses all these entities:
 
 ![used_entities](https://raw.githubusercontent.com/DigiBP/Team-Habsburg-Castle/master/src/common/images/pharmacyBot_2.PNG "Used Entities")
