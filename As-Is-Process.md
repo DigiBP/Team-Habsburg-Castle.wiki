@@ -1,5 +1,5 @@
 ## As Is process
-![asis](https://raw.githubusercontent.com/DigiBP/Team-Habsburg-Castle/master/src/common/images/asis.PNG "asis process")
+![asis](https://raw.githubusercontent.com/DigiBP/Team-Habsburg-Castle/master/src/common/images/AsIs.PNG "asis process")
 
 We have used different scenarios and add-ons in order to digitalize the process. We have created the following:
 
