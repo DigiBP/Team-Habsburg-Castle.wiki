@@ -11,5 +11,20 @@ In Camunda the convert process is used once, in the previous steps, the option â
 
 ## Overview structure of processing chain
 ![camunda_handwritten3](https://raw.githubusercontent.com/DigiBP/Team-Habsburg-Castle/master/src/common/images/Handwritten3.jpg "camunda_handwritten3")
-![camunda_handwritten4](https://raw.githubusercontent.com/DigiBP/Team-Habsburg-Castle/master/src/common/images/Handwritten4.jpg "camunda_handwritten4")
 
+### In-depth overview
+![camunda_handwritten4](https://raw.githubusercontent.com/DigiBP/Team-Habsburg-Castle/master/src/common/images/Handwritten4.jpg "camunda_handwritten4")
+This webhook allows us to activate the scenario with a http request to Integromat. The corresponding http link given in the webhook must be used in Camunda to get a response. The response depends on the scenario given in Integromat; in our case it triggers the next module. 
+
+![camunda_handwritten5](https://raw.githubusercontent.com/DigiBP/Team-Habsburg-Castle/master/src/common/images/Handwritten5.jpg "camunda_handwritten5")
+Once the webhook is triggered by a http request, it will obtain a certain file on Google Drive and would download the given image of a prescription. In our scenario the Google Drive is connected to a specific user (member of the pharmacy project). 
+
+![camunda_handwritten6](https://raw.githubusercontent.com/DigiBP/Team-Habsburg-Castle/master/src/common/images/Handwritten6.jpg "camunda_handwritten6")
+Our integrated Google Cloud Vision allows us to read the downloaded image of the prescription and transform it into a type string. The string is represented in a json format. The documentation about this library can be accessed through this link: https://cloud.google.com/vision/docs/ handwriting
+The library will return any given handwritten char, even line breaks. We were facing several issues with line breaks within a json object; thus, we used a text parser to remove them. 
+
+![camunda_handwritten7](https://raw.githubusercontent.com/DigiBP/Team-Habsburg-Castle/master/src/common/images/Handwritten7.jpg "camunda_handwritten7")
+As already mentioned, the text parser allows us to remove line breaks which are typically coded with (\n) a regular expression within the module allows us to replace these line breaks. The following regex command allows us to perform this modification: (\r\n|\r|\n)
+
+![camunda_handwritten8](https://raw.githubusercontent.com/DigiBP/Team-Habsburg-Castle/master/src/common/images/Handwritten8.jpg "camunda_handwritten8")
+Finally, the response sent back from the http request is a json object containing the converted handwritten prescription. 
