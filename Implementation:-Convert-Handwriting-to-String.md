@@ -1,5 +1,5 @@
-### Test
+# Description of the implemented workflow
 
-## Test
+Handwritten prescription often require a certain level of skill to encrypt, thus we thought about a mechanism that would allow us improving security and uncertainty from employee. That mechanism would read an uploaded image file and encrypt the handwriting and finally convert it into a computer readable value of the type string. 
 
-# Test
+## Implementation in Camunda
