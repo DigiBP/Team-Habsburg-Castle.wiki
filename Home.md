@@ -2,7 +2,7 @@
 
 This WIKI serves as a general overview for our deliverables. In a way it is a WIKI for a WIKI. We hereby shortly summarize the deliverables that we have produced:
 
-[Background](https://github.com/DigiBP/Team-Habsburg-Castle/wiki/Process-WIKI "Process WIKI"): As a first step, we shortly show the background of our project. The current form that is completed manually and the production steps are summarized here.
+[Background](https://github.com/DigiBP/Team-Habsburg-Castle/wiki/Background-Information "Background"): As a first step, we shortly show the background of our project. The current form that is completed manually and the production steps are summarized here.
 
 [Process](https://github.com/DigiBP/Team-Habsburg-Castle/wiki/Process-WIKI "Process WIKI"): we have created a WIKI that describes the process that we have digitalized in detail.
 
