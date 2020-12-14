@@ -1,5 +1,5 @@
 ## To Bo process
-![asis](https://raw.githubusercontent.com/DigiBP/Team-Habsburg-Castle/master/src/common/images/ToBe.PNG "asis process")
+![asis](https://raw.githubusercontent.com/DigiBP/Team-Habsburg-Castle/master/src/common/images/ToB.PNG "asis process")
 
 We have used brainstormed for different scenarios that we could further digitalize our process. Here is what we came up with:
 
