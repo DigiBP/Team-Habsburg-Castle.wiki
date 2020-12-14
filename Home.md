@@ -2,8 +2,16 @@
 
 This WIKI serves as a general overview for our deliverables. In a way it is a WIKI for a WIKI. We hereby shortly summarize the deliverables that we have produced:
 
-[Process](https://github.com/DigiBP/Team-Habsburg-Castle/wiki/Process-WIKI "Process WIKI"): we have created a WIKI that shortly describes our process.
+[Background](https://github.com/DigiBP/Team-Habsburg-Castle/wiki/Process-WIKI "Process WIKI"): As a first step, we shortly show the background of our project. The current form that is completed manually and the production steps are summarized here.
+
+[Process](https://github.com/DigiBP/Team-Habsburg-Castle/wiki/Process-WIKI "Process WIKI"): we have created a WIKI that describes the process that we have digitalized in detail.
+
+Within our process, we have used different scenarios and digitalization ideas. They all have separate WIKIs. 
 
 [PharmacyBot](https://github.com/DigiBP/Team-Habsburg-Castle/wiki/PharmacyBot-WIKI "PharmacyBot WIKI"): by using our bot, medicinal personell can request products independently.
 
 [Convert Handwriting](https://github.com/DigiBP/Team-Habsburg-Castle/wiki/Implementation:-Convert-Handwriting-to-String): Describes the implementation of the workflow required to receive a computer readable string. 
+
+[DMN Table](https://github.com/DigiBP/Team-Habsburg-Castle/wiki/Implementation:-Convert-Handwriting-to-String): before a medicine is produced, a pharmacist must check its manufacturability. We use a DMN table for this check. 
+
+[Calculate AMBV Risk Value](https://github.com/DigiBP/Team-Habsburg-Castle/wiki/Implementation:-Convert-Handwriting-to-String): to know whether a medicine can be produced in the normal laboratory or the clean laboratory we use the scenario AMBV Risk Value calculator. By completing this scenario, the risk value is automatically calculated. 
