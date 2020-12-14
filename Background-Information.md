@@ -32,8 +32,7 @@ We first created the as-is process in order to show what activities and roles th
 
 Actors:
 1. Apotheker (Pharmacist)
-2. Pharma-Assistentin (Pharmaceutical technical assistant)
-3. Auszubildende (Trainee)
+2. Pharma-Assistentin (Pharmaceutical assistant)
 
 Activities:
 1. Filling out order-entry form.
@@ -41,6 +40,7 @@ Activities:
 3. Decide where to produce the medication.
 4. Produce the medication.
 5. Do the billing and shipping.
+6. Finish Documentation
 
 We started to brainstorm on the different parts of the process and how we can digitalize them:
 
