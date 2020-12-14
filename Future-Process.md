@@ -1,5 +1,5 @@
 ## To Bo process
-![tobe](https://raw.githubusercontent.com/DigiBP/Team-Habsburg-Castle/master/src/common/images/ToBe.PNG "tobe")
+![tobe](https://raw.githubusercontent.com/DigiBP/Team-Habsburg-Castle/master/src/common/images/ToBe1.PNG "tobe")
 
 We have used brainstormed for different scenarios that we could further digitalize our process. Here is what we came up with:
 
