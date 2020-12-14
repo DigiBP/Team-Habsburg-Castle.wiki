@@ -14,4 +14,4 @@ Within our process, we have used different scenarios and digitalization ideas. T
 
 [DMN Table](https://github.com/DigiBP/Team-Habsburg-Castle/wiki/Implementation:-Convert-Handwriting-to-String): before a medicine is produced, a pharmacist must check its manufacturability. We use a DMN table for this check. 
 
-[Calculate AMBV Risk Value](https://github.com/DigiBP/Team-Habsburg-Castle/wiki/Implementation:-Convert-Handwriting-to-String): to know whether a medicine can be produced in the normal laboratory or the clean laboratory we use the scenario AMBV Risk Value calculator. By completing this scenario, the risk value is automatically calculated. 
+[Calculate AMBV Risk Value](hhttps://github.com/DigiBP/Team-Habsburg-Castle/wiki/Integration-of-automated-Risk-Value-Calculator): to know whether a medicine can be produced in the normal laboratory or the clean laboratory we use the scenario AMBV Risk Value calculator. By completing this scenario, the risk value is automatically calculated. 
