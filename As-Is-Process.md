@@ -13,6 +13,6 @@ DMN: We use a DMN table to decide whether or not a product is manufacturable.
 
 AMBV risk Calculator: In order to calculate which laboratory to use, we need a AMBV risk value. To calculate this value, we have used an integromat scenario. 
 
-## Step One: Define order type
+### Step One: Define order type
 ![stepOne](https://raw.githubusercontent.com/DigiBP/Team-Habsburg-Castle/master/src/common/images/stepone.PNG "Step One")
-When a new process instance is started, the user decides whether to fill out the entry form in the traditional way or with the PharmacyBot
+When a new process instance is started, the user decides whether to fill out the entry form in the traditional way or with the PharmacyBot.
