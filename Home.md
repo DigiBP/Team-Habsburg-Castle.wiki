@@ -1,4 +1,4 @@
-## Background
+## Structure of WIKI
 
 This WIKI serves as a general overview for our deliverables. In a way it is a WIKI for a WIKI. We hereby shortly summarize the deliverables that we have produced:
 
