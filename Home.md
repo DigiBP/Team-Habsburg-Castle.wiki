@@ -4,7 +4,7 @@ This WIKI serves as a general overview for our deliverables. In a way it is a WI
 
 [Background](https://github.com/DigiBP/Team-Habsburg-Castle/wiki/Background-Information "Background"): As a first step, we shortly show the background of our project. The current form that is completed manually and the production steps are summarized here.
 
-[Process](https://github.com/DigiBP/Team-Habsburg-Castle/wiki/Process-WIKI "Process WIKI"): we have created a WIKI that describes the process that we have digitalized in detail.
+[Process](hhttps://github.com/DigiBP/Team-Habsburg-Castle/wiki/Digitalized-As-Is-Process "Digitalized Process"): we have created a WIKI that describes the process that we have digitalized in detail.
 
 Within our process, we have used different scenarios and digitalization ideas. They all have separate WIKIs. 
 
@@ -14,4 +14,4 @@ Within our process, we have used different scenarios and digitalization ideas. T
 
 [DMN Table](https://github.com/DigiBP/Team-Habsburg-Castle/wiki/Implementation:-Convert-Handwriting-to-String): before a medicine is produced, a pharmacist must check its manufacturability. We use a DMN table for this check. 
 
-[Calculate AMBV Risk Value](hhttps://github.com/DigiBP/Team-Habsburg-Castle/wiki/Integration-of-automated-Risk-Value-Calculator): to know whether a medicine can be produced in the normal laboratory or the clean laboratory we use the scenario AMBV Risk Value calculator. By completing this scenario, the risk value is automatically calculated. 
+[Calculate AMBV Risk Value](https://github.com/DigiBP/Team-Habsburg-Castle/wiki/Integration-of-automated-Risk-Value-Calculator "Risk Calculator"): to know whether a medicine can be produced in the normal laboratory or the clean laboratory we use the scenario AMBV Risk Value calculator. By completing this scenario, the risk value is automatically calculated. 
