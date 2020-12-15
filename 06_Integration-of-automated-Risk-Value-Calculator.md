@@ -9,7 +9,7 @@ That’s why our automated process needs an integrated calculator that assigns t
 ## AMBV Risk Value calculation procedure example
 ![calculation](https://raw.githubusercontent.com/DigiBP/Team-Habsburg-Castle/master/src/common/images/AMBV_2.PNG "calculation")
 
-## Google sheet for calculation
+## Google Sheet for calculation
 As Google Sheets might be easily integrated within an Integromat scenario, we can prepare a sheet to perform the actual calculation of the “Risk Value”. For this step, you need to work with “If-Statements” to assign the possible enum choices to the corresponding factor. Also, it is recommended to work with multiple sheets to separate the basic concepts and the customer selected input values we want to modify every time the service task has been scheduled. See the following screenshot as an additional explanation to understand how the Google Sheet should be developed.
 
 ![googlesheet](https://raw.githubusercontent.com/DigiBP/Team-Habsburg-Castle/master/src/common/images/AMBV_3.PNG "googlesheet")
