@@ -47,3 +47,4 @@ We have here an example of a prescription written by a physician, we would snaps
 For this we upload prior starting the process on Google Drive and start the process on Camunda. For the purpose of showing an example, we can simply read the http-request with Postman and receive the following response.
 
 ![camunda_handwritten9](https://raw.githubusercontent.com/DigiBP/Team-Habsburg-Castle/master/src/common/images/Handwritten9.jpg "camunda_handwritten9")
+![camunda_handwritten12](https://raw.githubusercontent.com/DigiBP/Team-Habsburg-Castle/master/src/common/images/Handwritten12.jpg "camunda_handwritten12")
