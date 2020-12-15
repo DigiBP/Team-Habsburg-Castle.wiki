@@ -6,7 +6,7 @@ This WIKI serves as a general overview for our deliverables. In a way it is a WI
 
 [Project](https://github.com/DigiBP/Team-Habsburg-Castle/projects "Project"): We used a project structure plan for this digitalization project.
 
-[Process](https://github.com/DigiBP/Team-Habsburg-Castle/wiki/Digitalized-As-Is-Process "Digitalized Process"): we have created a WIKI that describes the process that we have digitalized in detail.
+[Process](https://github.com/DigiBP/Team-Habsburg-Castle/wiki/02_Digitalized-As-Is-Process "Digitalized Process"): we have created a WIKI that describes the process that we have digitalized in detail.
 
 Within our process, we have used different scenarios and digitalization ideas. They all have separate WIKIs. 
 
