@@ -12,7 +12,7 @@ Within our process, we have used different scenarios and digitalization ideas. T
 
 [PharmacyBot](https://github.com/DigiBP/Team-Habsburg-Castle/wiki/03_PharmacyBot-WIKI "PharmacyBot WIKI"): by using our bot, medicinal personell can request products independently.
 
-[Convert Handwriting](https://github.com/DigiBP/Team-Habsburg-Castle/wiki/04_Convert-Handwriting-to-String"OCR"): Describes the implementation of the workflow required to receive a computer readable string. 
+[Convert Handwriting](https://github.com/DigiBP/Team-Habsburg-Castle/wiki/04_Convert-Handwriting-to-String "OCR"): Describes the implementation of the workflow required to receive a computer readable string. 
 
 [DMN Table](https://github.com/DigiBP/Team-Habsburg-Castle/wiki/05_DMN-table "DMN"): before a medicine is produced, a pharmacist must check its manufacturability. We use a DMN table for this check. 
 
