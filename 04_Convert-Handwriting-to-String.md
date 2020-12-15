@@ -42,7 +42,7 @@ Integromat and Google Vision Modules require a subscription, for testing purpose
 We have here an example of a prescription written by a physician, we would snapshot the part which contains the name of the drug, in this case Estradiol 5mg, now we want to have this converted into a computer readable variable of type String. 
 
 
-![camunda_handwritten11](https://raw.githubusercontent.com/DigiBP/Team-Habsburg-Castle/master/src/common/images/Handwritten11.jpg "camunda_handwritten11")
+![camunda_handwritten11](https://raw.githubusercontent.com/DigiBP/Team-Habsburg-Castle/master/src/common/images/Handwritten11.jpeg "camunda_handwritten11")
 
 For this we upload prior starting the process on Google Drive and start the process on Camunda. For the purpose of showing an example, we can simply read the http-request with Postman and receive the following response.
 
