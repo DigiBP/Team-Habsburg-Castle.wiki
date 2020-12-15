@@ -18,6 +18,8 @@ Within our process, we have used different scenarios and digitalization ideas. T
 
 [Calculate AMBV Risk Value](https://github.com/DigiBP/Team-Habsburg-Castle/wiki/Integration-of-automated-Risk-Value-Calculator "Risk Calculator"): to know whether a medicine can be produced in the normal laboratory or the clean laboratory we use the scenario AMBV Risk Value calculator. By completing this scenario, the risk value is automatically calculated.
 
-[Roles](https://github.com/DigiBP/Team-Habsburg-Castle/wiki/07_User-Roles "User Roles"): We created a role concept that we have documented accordingly. 
+[Roles](https://github.com/DigiBP/Team-Habsburg-Castle/wiki/07_User-Roles "User Roles"): We created a role concept that we have documented accordingly.
+ 
+[Analytics](https://github.com/DigiBP/Team-Habsburg-Castle/wiki/08_Process-Analytics "Analytics"): In order to be able to make some further data mining, we have started with a small analytics part of our process.
 
 As we were not able to digitalize everything we wanted to, we tried to create an outlook. Some kind of future scenario and ideas: [FutureScenario](https://github.com/DigiBP/Team-Habsburg-Castle/wiki/Future-Process "Future Scenario")
