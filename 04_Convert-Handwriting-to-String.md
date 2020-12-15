@@ -30,5 +30,20 @@ As already mentioned, the text parser allows us to remove line breaks which are 
 Finally, the response sent back from the http request is a json object containing the converted handwritten prescription. 
 
 
-![camunda_handwritten10](https://raw.githubusercontent.com/DigiBP/Team-Habsburg-Castle/master/src/common/images/Handwritten10.jpg "camunda_handwritten10")
+
 Integromat and Google Vision Modules require a subscription, for testing purposes we used the FREE edition, which has certain limitations in operations and data transfer. Prices are listed on https://cloud.google.com/vision#pricing as well as on https://www.integromat.com/org/661054/subscribe. 
+
+
+![camunda_handwritten10](https://raw.githubusercontent.com/DigiBP/Team-Habsburg-Castle/master/src/common/images/Handwritten10.jpg "camunda_handwritten10")
+
+
+
+# Example
+We have here an example of a prescription written by a physician, we would snapshot the part which contains the name of the drug, in this case Estradiol 5mg, now we want to have this converted into a computer readable variable of type String. 
+
+
+![camunda_handwritten11](https://raw.githubusercontent.com/DigiBP/Team-Habsburg-Castle/master/src/common/images/Handwritten11.jpg "camunda_handwritten11")
+
+For this we upload prior starting the process on Google Drive and start the process on Camunda. For the purpose of showing an example, we can simply read the http-request with Postman and receive the following response.
+
+![camunda_handwritten9](https://raw.githubusercontent.com/DigiBP/Team-Habsburg-Castle/master/src/common/images/Handwritten9.jpg "camunda_handwritten9")
