@@ -10,7 +10,7 @@ This WIKI serves as a general overview for our deliverables. In a way it is a WI
 
 Within our process, we have used different scenarios and digitalization ideas. They all have separate WIKIs. 
 
-[PharmacyBot](https://github.com/DigiBP/Team-Habsburg-Castle/wiki/03_PharmacyBot-WIKI "PharmacyBot WIKI"): by using our bot, medicinal personell can request products independently.
+[PharmacyBot](https://github.com/DigiBP/Team-Habsburg-Castle/wiki/03_PharmacyBot "PharmacyBot WIKI"): by using our bot, medicinal personell can request products independently.
 
 [Convert Handwriting](https://github.com/DigiBP/Team-Habsburg-Castle/wiki/04_Convert-Handwriting-to-String "OCR"): Describes the implementation of the workflow required to receive a computer readable string. 
 
